@@ -1,23 +1,20 @@
 #include <iostream>
 
 int main() {
-    int X, N;
-    int a, b;
+    int x, n, a, b;
     int total = 0;
 
-    std::cin >> X >> N;
+    std::cin >> x >> n;
 
-    for (int i = 0; i < N; i++) {
+    for (int i = 0; i < n; i++) {
         std::cin >> a >> b;
         total += a * b;
     }
 
-    if (total == X) {
+    if (total == x)
         std::cout << "Yes";
-    }
-    else {
+    else
         std::cout << "No";
-    }
 
     return 0;
 }
