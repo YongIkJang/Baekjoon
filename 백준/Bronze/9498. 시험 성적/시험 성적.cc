@@ -1,26 +1,19 @@
 #include <iostream>
 
 int main() {
-    int grade;
+    int score;
+    std::cin >> score;
 
-    std::cin >> grade;
-
-    if(grade >= 90){
-        std::cout << "A" << std::endl;
-    }
-    else if(grade >= 80){
-        std::cout << "B" << std::endl;
-    }
-    else if(grade >= 70){
-        std::cout << "C" << std::endl;
-    }
-    else if(grade >= 60){
-        std::cout << "D" << std::endl;
-    }
-    else{
-        std::cout << "F" << std::endl;
-    }
-
+    if (score >= 90)
+        std::cout << 'A';
+    else if (score >= 80)
+        std::cout << 'B';
+    else if (score >= 70)
+        std::cout << 'C';
+    else if (score >= 60)
+        std::cout << 'D';
+    else
+        std::cout << 'F';
 
     return 0;
 }
