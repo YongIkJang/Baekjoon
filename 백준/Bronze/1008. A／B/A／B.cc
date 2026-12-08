@@ -1,10 +1,9 @@
 #include <iostream>
 #include <iomanip>
 
-int main(){
+int main() {
     double a, b;
     std::cin >> a >> b;
-    double result = a / b;
-    std::cout << std::setprecision(15) <<result << std::endl;
+    std::cout << std::setprecision(15) << a / b;
     return 0;
 }
