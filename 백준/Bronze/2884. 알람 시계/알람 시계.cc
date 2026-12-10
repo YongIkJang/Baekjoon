@@ -1,23 +1,21 @@
-    #include <iostream>
+#include <iostream>
 
-    int main() {
-        int hour, time;
-        std::cin >> hour >> time;
+int main() {
+    int h, m;
+    std::cin >> h >> m;
 
-        if (time - 45 >= 0){
-            time -= 45;
-        }
-        else{
-            if (hour - 1 >= 0){
-            hour -= 1;
-            time = 60 - (45 - time);
-            }
-            else {
-                hour = 23;
-                time = 60 - (45 - time);
-            }
-        }
+    m -= 45;
 
-        std::cout << hour <<" " <<  time << std::endl;
-        return 0;
+    if (m < 0) {
+        m += 60;
+        h -= 1;
     }
+
+    if (h < 0) {
+        h = 23;
+    }
+
+    std::cout << h << ' ' << m;
+
+    return 0;
+}
