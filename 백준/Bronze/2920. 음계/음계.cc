@@ -39,3 +39,31 @@ int main(){
         std::cout << "descending" << "\n";
     }
 }
+
+/*
+숫자 하나하나에 집중하지 말고 방향 관점에서도 생각해보기(대소만으로도 충분히 해결 가능)
+#include <iostream>
+
+int main() {
+    int a, b;
+    std::cin >> a;
+
+    bool asc = true;
+    bool desc = true;
+
+    for (int i = 1; i < 8; i++) {
+        std::cin >> b;
+
+        if (a < b) desc = false;
+        else if (a > b) asc = false;
+
+        a = b;
+    }
+
+    if (asc) std::cout << "ascending";
+    else if (desc) std::cout << "descending";
+    else std::cout << "mixed";
+
+    return 0;
+}
+*/
