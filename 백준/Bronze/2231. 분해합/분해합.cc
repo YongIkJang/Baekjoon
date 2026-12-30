@@ -41,3 +41,35 @@ int main(){
     
     return 0;
 }
+
+/*  반대로도 생각해볼것
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+    cin >> n;
+
+    for (int i = 1; i < n; i++) {
+        int temp = i;
+        int result = i;
+
+        while (temp > 0) {
+            result += temp % 10;
+            temp /= 10;
+        }
+
+        if (result == n) {
+            cout << i << '\n';
+            return 0;
+        }
+    }
+
+    cout << 0 << '\n';
+    return 0;
+}
+
+핵심은 % 10으로 마지막 자리를 꺼내고, / 10으로 제거하는 것.
+
+*/
