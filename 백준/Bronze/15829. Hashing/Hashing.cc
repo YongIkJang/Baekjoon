@@ -23,6 +23,7 @@ int main(){
     std::cin >> input;
     for (int i = 0; i < L; i++) {
         sum += ((input[i] - 'a' + 1) * ppow(r,i)) % m;
+        sum %= m;
     }
 
     std::cout << sum << "\n";
