@@ -17,7 +17,7 @@ int main(){
     int m = 1234567891;
     long long sum = 0;
     int L;
-    int list[50] = {1};
+    long long list[50] = {1};
 
 
     std::string input;
