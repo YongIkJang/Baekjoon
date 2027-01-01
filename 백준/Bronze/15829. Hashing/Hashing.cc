@@ -17,12 +17,19 @@ int main(){
     int m = 1234567891;
     long long sum = 0;
     int L;
+    int list[50] = {1};
+
 
     std::string input;
     std::cin >> L;
     std::cin >> input;
+
+    for(int yo = 1; yo < L ;yo++){
+        list[yo] = (r * list[yo - 1]) % m;
+    } // 거듭제곱
+
     for (int i = 0; i < L; i++) {
-        sum += ((input[i] - 'a' + 1) * ppow(r,i)) % m;
+        sum += ((input[i] - 'a' + 1) % m) * list[i] % m;
         sum %= m;
     }
 
