@@ -15,14 +15,14 @@ int main(){
 
     int r = 31;
     int m = 1234567891;
-    int sum = 0;
+    long long sum = 0;
     int L;
 
     std::string input;
     std::cin >> L;
     std::cin >> input;
     for (int i = 0; i < L; i++) {
-        sum += (input[i] - 'a' + 1) * ppow(r,i);
+        sum += ((input[i] - 'a' + 1) * ppow(r,i)) % m;
     }
 
     std::cout << sum << "\n";
