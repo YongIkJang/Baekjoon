@@ -1,5 +1,9 @@
 #include <iostream>
 
+/*이런식으로 값 자체를 reverse해서 비교하는 방식도 존재
+reverse = reverse * 10 + n % 10;
+n /= 10;
+*/
 int main(){
     int count = 0;
     int tmp;
